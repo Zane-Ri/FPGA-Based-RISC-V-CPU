@@ -3,7 +3,8 @@
 May 22 2025
 00:13:55
 C:/Users/zanerichards/Desktop/risc-V-cpu/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,uvm,,,,,,
-,,,,,,tb_cpu_fetch,,,,,,,,
 C:/Users/zanerichards/Desktop/risc-V-cpu/project_1/project_1.srcs/sim_1/new/tb_imem.sv,1766785184,systemVerilog,,,,tb_imem,,uvm,../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/zanerichards/Desktop/risc-V-cpu/project_1/project_1.srcs/sim_1/new/tb_regfile.sv,1766863307,systemVerilog,,,,tb_regfile,,uvm,../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
 C:/Users/zanerichards/Desktop/risc-V-cpu/project_1/project_1.srcs/sources_1/new/cpu_fetch.sv,1766793094,systemVerilog,,C:/Users/zanerichards/Desktop/risc-V-cpu/project_1/project_1.srcs/sources_1/new/imem.sv,,cpu_fetch,,uvm,../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
 C:/Users/zanerichards/Desktop/risc-V-cpu/project_1/project_1.srcs/sources_1/new/imem.sv,1766791613,systemVerilog,,C:/Users/zanerichards/Desktop/risc-V-cpu/project_1/project_1.srcs/sim_1/new/tb_cpu_fetch.sv,,imem,,uvm,../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/zanerichards/Desktop/risc-V-cpu/project_1/project_1.srcs/sources_1/new/regfile.sv,1766863307,systemVerilog,,C:/Users/zanerichards/Desktop/risc-V-cpu/project_1/project_1.srcs/sim_1/new/tb_regfile.sv,,regfile,,uvm,../../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,

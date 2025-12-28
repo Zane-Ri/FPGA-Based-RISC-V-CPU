@@ -1,26 +1,3 @@
 Time resolution is 1 ps
- time   rst  state   pc         imem_addr   imem_rdata  instr
----------------------------------------------------------------
-                6000   1    0   0x00000000  0x00000000  0xxxxxxxxx  0x00000000
-               16000   1    0   0x00000000  0x00000000  0x11111111  0x00000000
-               26000   0    1   0x00000000  0x00000000  0x11111111  0x00000000
-               36000   0    0   0x00000004  0x00000004  0x11111111  0x11111111
-               46000   0    1   0x00000004  0x00000004  0x22222222  0x11111111
-               56000   0    0   0x00000008  0x00000008  0x22222222  0x22222222
-               66000   0    1   0x00000008  0x00000008  0x33333333  0x22222222
-               76000   0    0   0x0000000c  0x0000000c  0x33333333  0x33333333
-               86000   0    1   0x0000000c  0x0000000c  0x44444444  0x33333333
-               96000   0    0   0x00000010  0x00000010  0x44444444  0x44444444
-              106000   0    1   0x00000010  0x00000010  0xxxxxxxxx  0x44444444
-              116000   0    0   0x00000014  0x00000014  0xxxxxxxxx  0xxxxxxxxx
-              126000   0    1   0x00000014  0x00000014  0xxxxxxxxx  0xxxxxxxxx
-              136000   0    0   0x00000018  0x00000018  0xxxxxxxxx  0xxxxxxxxx
-              146000   0    1   0x00000018  0x00000018  0xxxxxxxxx  0xxxxxxxxx
-              156000   0    0   0x0000001c  0x0000001c  0xxxxxxxxx  0xxxxxxxxx
-              166000   0    1   0x0000001c  0x0000001c  0xxxxxxxxx  0xxxxxxxxx
-              176000   0    0   0x00000020  0x00000020  0xxxxxxxxx  0xxxxxxxxx
-              186000   0    1   0x00000020  0x00000020  0xxxxxxxxx  0xxxxxxxxx
-              196000   0    0   0x00000024  0x00000024  0xxxxxxxxx  0xxxxxxxxx
-              206000   0    1   0x00000024  0x00000024  0xxxxxxxxx  0xxxxxxxxx
-              216000   0    0   0x00000028  0x00000028  0xxxxxxxxx  0xxxxxxxxx
-$finish called at time : 225 ns : File "C:/Users/zanerichards/Desktop/risc-V-cpu/project_1/project_1.srcs/sim_1/new/tb_cpu_fetch.sv" Line 78
+PASS: regfile basic tests passed
+$finish called at time : 28 ns : File "C:/Users/zanerichards/Desktop/risc-V-cpu/project_1/project_1.srcs/sim_1/new/tb_regfile.sv" Line 72
